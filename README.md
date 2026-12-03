@@ -8,10 +8,7 @@ IFES – Campus Serra | Coordenadoria de Informática
 
 ## Integrantes
 
-| Aluna | Matrícula |
-|---|---|
-| Rafaela Guedes de Souza | `20252BSI0356` |
-| Maria Caitana Pascoal Banhos | `20252BSI0062` |
+Alunos e Matrícula: Rafaela Guedes de Souza - `20252BSI0356` | Maria Caitana Pascoal Banhos - `20252BSI0062`
 
 ## Sobre o projeto
 
