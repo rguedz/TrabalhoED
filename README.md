@@ -10,7 +10,7 @@ IFES – Campus Serra | Coordenadoria de Informática
 
 Alunos e Matrícula: Rafaela Guedes de Souza - `20252BSI0356` | Maria Caitana Pascoal Banhos - `20252BSI0062`
 
-## Sobre o projeto
+## Sobre o Trabalho
 
 O programa lê os arquivos `times.csv` e `partidas.csv`, calcula os resultados de cada time e organiza a classificação do campeonato. No final, mostra a tabela e um resumo na tela e também salva a classificação no arquivo `classificacao.csv`.
 
